@@ -6,10 +6,10 @@ Welcome to the **Healers Diary** wiki!
 This wiki is for users of v2.0 of the app and for developers looking to contribute to the ongoing development.
 
 ## User Guide
-If you are a user of the app, you should checkout [[users/Welcome]]
+If you are a user of the app, you should checkout [[users-Welcome]]
 
 ## Developer Documentation
-If you are a developer, please check out [[docs/Home]]
+If you are a developer, please check out [[docs]]
 
 ## Sponsors
 If you are looking to sponsor this project, please read our [Readme]() to learn more and use the sponsor button at the top right to contribute!
