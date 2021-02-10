@@ -1,0 +1,3 @@
+Thanks for using **Healers Diary**!
+
+Copyright © 2021 Yashovardhan Dhanania. All rights reserved. The application code and this wiki are available under [an open source license](https://github.com/yashovardhan99/HealersDiary/blob/master/LICENSE). Your usage of this app is governed by our [EULA](https://github.com/yashovardhan99/HealersDiary/blob/master/EULA.md) and [Privacy Policy](https://github.com/yashovardhan99/HealersDiary/blob/master/PRIVACY%20POLICY.md)
