@@ -1,9 +1,9 @@
 # User Guide
 Welcome to the **Healers Diary Users Guide**.
 
-## [Installation Guide](https://github.com/yashovardhan99/HealersDiary/wiki/users-Installation-Guide)
-- [Install from the play store](https://github.com/yashovardhan99/HealersDiary/wiki/users-Installation-Guide#google-play-store)
-- [Get a pre-release version](https://github.com/yashovardhan99/HealersDiary/wiki/users-Installation-Guide#pre-release-version)
+## [[Installation Guide|users-Installation-Guide]]
+- [[Install from the play store|users-Installation-Guide#google-play-store]]
+- [[Get a pre-release version|users-Installation-Guide#pre-release-version]]
 
 :construction: **This guide is still under Construction** :construction:
 
